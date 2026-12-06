@@ -1,4 +1,4 @@
-import { WebSocketServer } from 'ws'
+import http from 'http'; http.createServer((req,res)=>{res.writeHead(200);res.end('Lux Bot activo')}).listen(process.env.PORT||10000);import { WebSocketServer } from 'ws'
 import { spawn } from 'node:child_process'
 import { randomBytes } from 'node:crypto'
 import { existsSync } from 'node:fs'
