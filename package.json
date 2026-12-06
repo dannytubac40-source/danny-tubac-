@@ -1,0 +1,14 @@
+{
+  "name": "lux-wa-puente",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "baileys": "^7.0.1",
+    "pino": "^10.4.0",
+    "ws": "^8.23.1"
+  },
+  "allowScripts": {
+    "baileys@7.0.1": true,
+    "protobufjs@7.6.6": true
+  }
+}
